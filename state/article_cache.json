@@ -718,5 +718,17 @@
     "sector": "nuclear",
     "amount_usd_m": 2500,
     "date": "2026-11-24"
+  },
+  "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": "Florida",
+    "stage": 1,
+    "policy": null,
+    "detail_ai": "Energy Secretary Prevents Shutdown of Coal-Fired Power Generation in Florida Emergency order addresses grid reliability concerns and reduces the risk and costs of blackouts. Energy.gov November 30, 2026 Estimated Read Time min WASHINGTON —U.S.",
+    "era": "edf",
+    "sector": "grid",
+    "amount_usd_m": null,
+    "date": "2026-11-30"
   }
 }
