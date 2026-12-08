@@ -1,16 +1,18 @@
 {
-  "generated_at": "2026-12-07T03:57:11Z",
+  "generated_at": "2026-12-08T07:59:10Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
-  "new_since_last": [],
+  "new_since_last": [
+    "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas"
+  ],
   "items": [
     {
-      "id": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
-      "date": "2026-11-30",
-      "title": "Energy Secretary Prevents Shutdown of Coal-Fired Power Generation in Florida",
-      "url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+      "id": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
+      "date": "2026-12-07",
+      "title": "Energy Department Releases National Petroleum Council Recommendations to Improve Natural Gas Storage and Produced Water Management",
+      "url": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
       "source": "foa",
       "category": "NOFO",
       "sector": "grid",
@@ -18,10 +20,10 @@
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Florida",
+      "location": null,
       "stage": 1,
       "policy": null,
-      "detail_ai": "Energy Secretary Prevents Shutdown of Coal-Fired Power Generation in Florida Emergency order addresses grid reliability concerns and reduces the risk and costs of blackouts. Energy.gov November 30, 2026 Estimated Read Time min WASHINGTON —U.S.",
+      "detail_ai": "Energy Department Releases National Petroleum Council Recommendations to Improve Natural Gas Storage and Produced Water Management New reports provide recommendations to improve energy reliability and expand water recycling and beneficial reuse. Energy.gov December 7, 2026 Estimated Read Time min Th",
       "era": "edf"
     },
     {

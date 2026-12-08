@@ -730,5 +730,17 @@
     "sector": "grid",
     "amount_usd_m": null,
     "date": "2026-11-30"
+  },
+  "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": null,
+    "stage": 1,
+    "policy": null,
+    "detail_ai": "Energy Department Releases National Petroleum Council Recommendations to Improve Natural Gas Storage and Produced Water Management New reports provide recommendations to improve energy reliability and expand water recycling and beneficial reuse. Energy.gov December 7, 2026 Estimated Read Time min Th",
+    "era": "edf",
+    "sector": "grid",
+    "amount_usd_m": null,
+    "date": "2026-12-07"
   }
 }
