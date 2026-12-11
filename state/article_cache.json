@@ -742,5 +742,17 @@
     "sector": "grid",
     "amount_usd_m": null,
     "date": "2026-12-07"
+  },
+  "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": "Hawaii",
+    "stage": 1,
+    "policy": "Title 17 §1706 EDFP",
+    "detail_ai": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii Energy.gov December 9, 2026 Estimated Read Time min WASHINGTON— The U.S. Department of Energy’s (DOE) Office of Energy Dominance Financing (EDF) today announced a conditional loan commitment of u",
+    "era": "edf",
+    "sector": "grid",
+    "amount_usd_m": 3000,
+    "date": "2026-12-09"
   }
 }

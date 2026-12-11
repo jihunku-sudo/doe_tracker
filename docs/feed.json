@@ -1,27 +1,29 @@
 {
-  "generated_at": "2026-12-10T10:59:25Z",
+  "generated_at": "2026-12-11T11:53:13Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
-  "new_since_last": [],
+  "new_since_last": [
+    "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security"
+  ],
   "items": [
     {
-      "id": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
-      "date": "2026-12-07",
-      "title": "Energy Department Releases National Petroleum Council Recommendations to Improve Natural Gas Storage and Produced Water Management",
-      "url": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
+      "id": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
+      "date": "2026-12-09",
+      "title": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii",
+      "url": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
       "source": "foa",
       "category": "NOFO",
       "sector": "grid",
-      "amount_usd_m": null,
+      "amount_usd_m": 3000,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": null,
+      "location": "Hawaii",
       "stage": 1,
-      "policy": null,
-      "detail_ai": "Energy Department Releases National Petroleum Council Recommendations to Improve Natural Gas Storage and Produced Water Management New reports provide recommendations to improve energy reliability and expand water recycling and beneficial reuse. Energy.gov December 7, 2026 Estimated Read Time min Th",
+      "policy": "Title 17 §1706 EDFP",
+      "detail_ai": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii Energy.gov December 9, 2026 Estimated Read Time min WASHINGTON— The U.S. Department of Energy’s (DOE) Office of Energy Dominance Financing (EDF) today announced a conditional loan commitment of u",
       "era": "edf"
     },
     {
