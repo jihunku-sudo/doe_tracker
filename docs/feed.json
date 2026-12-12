@@ -1,29 +1,30 @@
 {
-  "generated_at": "2026-12-11T11:53:13Z",
+  "generated_at": "2026-12-12T12:04:17Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
   "new_since_last": [
-    "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security"
+    "https://www.energy.gov/cmei/fuels/articles/reminder-apply-doe-sbirsttr-phase-i-pitch",
+    "https://www.energy.gov/articles/fact-sheet-president-trumps-ratepayer-protection-pledge-lowering-electricity-costs"
   ],
   "items": [
     {
-      "id": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
-      "date": "2026-12-09",
-      "title": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii",
-      "url": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
+      "id": "https://www.energy.gov/cmei/fuels/articles/reminder-apply-doe-sbirsttr-phase-i-pitch",
+      "date": "2026-12-11",
+      "title": "Reminder to Apply: DOE SBIR/STTR Phase I Pitch",
+      "url": "https://www.energy.gov/cmei/fuels/articles/reminder-apply-doe-sbirsttr-phase-i-pitch",
       "source": "foa",
       "category": "NOFO",
-      "sector": "grid",
-      "amount_usd_m": 3000,
+      "sector": "nuclear",
+      "amount_usd_m": 200,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Hawaii",
+      "location": null,
       "stage": 1,
-      "policy": "Title 17 §1706 EDFP",
-      "detail_ai": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii Energy.gov December 9, 2026 Estimated Read Time min WASHINGTON— The U.S. Department of Energy’s (DOE) Office of Energy Dominance Financing (EDF) today announced a conditional loan commitment of u",
+      "policy": null,
+      "detail_ai": "Reminder to Apply: DOE SBIR/STTR Phase I Pitch Alternative Fuels and Feedstocks Office December 11, 2026 Estimated Read Time min Don't miss your opportunity to advance American innovation. The deadline to submit pitches for DOE’s Fall 2026 SBIR/STTR Phase I Topics is fast approaching!",
       "era": "edf"
     },
     {
@@ -63,21 +64,21 @@
       "era": "edf"
     },
     {
-      "id": "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission",
-      "date": "2026-11-24",
-      "title": "FACT SHEET: The Energy Department is Delivering on President Trump's Genesis Mission",
-      "url": "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission",
+      "id": "https://www.energy.gov/articles/fact-sheet-president-trumps-ratepayer-protection-pledge-lowering-electricity-costs",
+      "date": "2026-12-11",
+      "title": "FACT SHEET: President Trump's Ratepayer Protection Pledge Is Lowering Electricity Costs For Americans",
+      "url": "https://www.energy.gov/articles/fact-sheet-president-trumps-ratepayer-protection-pledge-lowering-electricity-costs",
       "source": "foa",
       "category": "NOFO",
       "sector": "nuclear",
-      "amount_usd_m": 2500,
+      "amount_usd_m": 26500,
       "blurb": "",
       "enriched": true,
-      "sponsor": "DOE Grant Program",
-      "location": "Idaho",
+      "sponsor": "Alliant Energy",
+      "location": "Alabama, Georgia, Indiana 외 5개 주",
       "stage": 1,
       "policy": null,
-      "detail_ai": "FACT SHEET: The Energy Department is Delivering on President Trump's Genesis Mission In just one year, President Trump’s Genesis Mission has mobilized America’s scientific enterprise, secured billions in public-private partnerships, and laid the foundation for a new era of scientific discovery.",
+      "detail_ai": "FACT SHEET: President Trump's Ratepayer Protection Pledge Is Lowering Electricity Costs For Americans President Trump’s Ratepayer Protection Pledge is delivering savings and powering prosperity for American families in Indiana and across the country Energy.gov December 11, 2026 Estimated Read Time m",
       "era": "edf"
     },
     {

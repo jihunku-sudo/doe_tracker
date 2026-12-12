@@ -754,5 +754,29 @@
     "sector": "grid",
     "amount_usd_m": 3000,
     "date": "2026-12-09"
+  },
+  "https://www.energy.gov/cmei/fuels/articles/reminder-apply-doe-sbirsttr-phase-i-pitch": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": null,
+    "stage": 1,
+    "policy": null,
+    "detail_ai": "Reminder to Apply: DOE SBIR/STTR Phase I Pitch Alternative Fuels and Feedstocks Office December 11, 2026 Estimated Read Time min Don't miss your opportunity to advance American innovation. The deadline to submit pitches for DOE’s Fall 2026 SBIR/STTR Phase I Topics is fast approaching!",
+    "era": "edf",
+    "sector": "nuclear",
+    "amount_usd_m": 200,
+    "date": "2026-12-11"
+  },
+  "https://www.energy.gov/articles/fact-sheet-president-trumps-ratepayer-protection-pledge-lowering-electricity-costs": {
+    "enriched": true,
+    "sponsor": "Alliant Energy",
+    "location": "Alabama, Georgia, Indiana 외 5개 주",
+    "stage": 1,
+    "policy": null,
+    "detail_ai": "FACT SHEET: President Trump's Ratepayer Protection Pledge Is Lowering Electricity Costs For Americans President Trump’s Ratepayer Protection Pledge is delivering savings and powering prosperity for American families in Indiana and across the country Energy.gov December 11, 2026 Estimated Read Time m",
+    "era": "edf",
+    "sector": "nuclear",
+    "amount_usd_m": 26500,
+    "date": "2026-12-11"
   }
 }
