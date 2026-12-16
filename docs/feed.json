@@ -1,27 +1,29 @@
 {
-  "generated_at": "2026-12-15T16:21:07Z",
+  "generated_at": "2026-12-16T10:01:54Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
-  "new_since_last": [],
+  "new_since_last": [
+    "https://www.energy.gov/em/articles/energy-department-supports-new-pnnl-program-build-next-generation-workforce"
+  ],
   "items": [
     {
-      "id": "https://www.energy.gov/cmei/fuels/articles/reminder-apply-doe-sbirsttr-phase-i-pitch",
-      "date": "2026-12-11",
-      "title": "Reminder to Apply: DOE SBIR/STTR Phase I Pitch",
-      "url": "https://www.energy.gov/cmei/fuels/articles/reminder-apply-doe-sbirsttr-phase-i-pitch",
+      "id": "https://www.energy.gov/em/articles/energy-department-supports-new-pnnl-program-build-next-generation-workforce",
+      "date": "2026-12-15",
+      "title": "Energy Department Supports New PNNL Program to Build Next Generation Workforce",
+      "url": "https://www.energy.gov/em/articles/energy-department-supports-new-pnnl-program-build-next-generation-workforce",
       "source": "foa",
       "category": "NOFO",
-      "sector": "nuclear",
-      "amount_usd_m": 200,
+      "sector": "mixed",
+      "amount_usd_m": 1,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": null,
+      "location": "Washington",
       "stage": 1,
       "policy": null,
-      "detail_ai": "Reminder to Apply: DOE SBIR/STTR Phase I Pitch Alternative Fuels and Feedstocks Office December 11, 2026 Estimated Read Time min Don't miss your opportunity to advance American innovation. The deadline to submit pitches for DOE’s Fall 2026 SBIR/STTR Phase I Topics is fast approaching!",
+      "detail_ai": "Energy Department Supports New PNNL Program to Build Next Generation Workforce DOE's Office of Environmental Management (EM) today announced a $1.5 million investment in the Pacific Northwest National Laboratory's new environmental sciences field station program, an experiential, credit-bearing inte",
       "era": "edf"
     },
     {

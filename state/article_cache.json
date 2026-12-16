@@ -778,5 +778,17 @@
     "sector": "nuclear",
     "amount_usd_m": 26500,
     "date": "2026-12-11"
+  },
+  "https://www.energy.gov/em/articles/energy-department-supports-new-pnnl-program-build-next-generation-workforce": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": "Washington",
+    "stage": 1,
+    "policy": null,
+    "detail_ai": "Energy Department Supports New PNNL Program to Build Next Generation Workforce DOE's Office of Environmental Management (EM) today announced a $1.5 million investment in the Pacific Northwest National Laboratory's new environmental sciences field station program, an experiential, credit-bearing inte",
+    "era": "edf",
+    "sector": "mixed",
+    "amount_usd_m": 1,
+    "date": "2026-12-15"
   }
 }
