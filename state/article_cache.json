@@ -790,5 +790,17 @@
     "sector": "mixed",
     "amount_usd_m": 1,
     "date": "2026-12-15"
+  },
+  "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": "Idaho",
+    "stage": 6,
+    "policy": null,
+    "detail_ai": "Department of Energy’s Office of Nuclear Energy Celebrates Radiant Microreactor Achieving Criticality Office of Nuclear Energy December 16, 2026 Estimated Read Time min Radiant’s Kaleidos is the first reactor design to achieve criticality at the Department of Energy’s new microreactor test bed WASHI",
+    "era": "edf",
+    "sector": "nuclear",
+    "amount_usd_m": 49,
+    "date": "2026-12-16"
   }
 }

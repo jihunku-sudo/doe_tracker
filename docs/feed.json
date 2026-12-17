@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T10:01:54Z",
+  "generated_at": "2026-12-17T02:57:08Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
   "new_since_last": [
-    "https://www.energy.gov/em/articles/energy-department-supports-new-pnnl-program-build-next-generation-workforce"
+    "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving"
   ],
   "items": [
     {
-      "id": "https://www.energy.gov/em/articles/energy-department-supports-new-pnnl-program-build-next-generation-workforce",
-      "date": "2026-12-15",
-      "title": "Energy Department Supports New PNNL Program to Build Next Generation Workforce",
-      "url": "https://www.energy.gov/em/articles/energy-department-supports-new-pnnl-program-build-next-generation-workforce",
+      "id": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+      "date": "2026-12-16",
+      "title": "Department of Energy’s Office of Nuclear Energy Celebrates Radiant Microreactor Achieving Criticality",
+      "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
       "source": "foa",
       "category": "NOFO",
-      "sector": "mixed",
-      "amount_usd_m": 1,
+      "sector": "nuclear",
+      "amount_usd_m": 49,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Washington",
-      "stage": 1,
+      "location": "Idaho",
+      "stage": 6,
       "policy": null,
-      "detail_ai": "Energy Department Supports New PNNL Program to Build Next Generation Workforce DOE's Office of Environmental Management (EM) today announced a $1.5 million investment in the Pacific Northwest National Laboratory's new environmental sciences field station program, an experiential, credit-bearing inte",
+      "detail_ai": "Department of Energy’s Office of Nuclear Energy Celebrates Radiant Microreactor Achieving Criticality Office of Nuclear Energy December 16, 2026 Estimated Read Time min Radiant’s Kaleidos is the first reactor design to achieve criticality at the Department of Energy’s new microreactor test bed WASHI",
       "era": "edf"
     },
     {
