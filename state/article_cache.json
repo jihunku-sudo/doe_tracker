@@ -802,5 +802,17 @@
     "sector": "nuclear",
     "amount_usd_m": 49,
     "date": "2026-12-16"
+  },
+  "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": "Virginia",
+    "stage": 1,
+    "policy": null,
+    "detail_ai": "Register Today: 2027 Alternative Fuels and Feedstocks Office Peer Review Meeting The U.S. Department of Energy Alternative Fuels and Feedstocks Office will hold its 2027 Peer Review Meeting April 19–22, 2027, at the Hyatt Regency Crystal City in Arlington, Virginia.",
+    "era": "edf",
+    "sector": "ccs",
+    "amount_usd_m": null,
+    "date": "2026-12-17"
   }
 }

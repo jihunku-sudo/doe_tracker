@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-17T02:57:08Z",
+  "generated_at": "2026-12-18T01:53:47Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
   "new_since_last": [
-    "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving"
+    "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting"
   ],
   "items": [
     {
-      "id": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
-      "date": "2026-12-16",
-      "title": "Department of Energy’s Office of Nuclear Energy Celebrates Radiant Microreactor Achieving Criticality",
-      "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+      "id": "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting",
+      "date": "2026-12-17",
+      "title": "Register Today: 2027 Alternative Fuels and Feedstocks Office Peer Review Meeting",
+      "url": "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting",
       "source": "foa",
       "category": "NOFO",
-      "sector": "nuclear",
-      "amount_usd_m": 49,
+      "sector": "ccs",
+      "amount_usd_m": null,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Idaho",
-      "stage": 6,
+      "location": "Virginia",
+      "stage": 1,
       "policy": null,
-      "detail_ai": "Department of Energy’s Office of Nuclear Energy Celebrates Radiant Microreactor Achieving Criticality Office of Nuclear Energy December 16, 2026 Estimated Read Time min Radiant’s Kaleidos is the first reactor design to achieve criticality at the Department of Energy’s new microreactor test bed WASHI",
+      "detail_ai": "Register Today: 2027 Alternative Fuels and Feedstocks Office Peer Review Meeting The U.S. Department of Energy Alternative Fuels and Feedstocks Office will hold its 2027 Peer Review Meeting April 19–22, 2027, at the Hyatt Regency Crystal City in Arlington, Virginia.",
       "era": "edf"
     },
     {
