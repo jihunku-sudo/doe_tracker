@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18T01:53:47Z",
+  "generated_at": "2026-12-19T01:49:57Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
   "new_since_last": [
-    "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting"
+    "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory"
   ],
   "items": [
     {
-      "id": "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting",
-      "date": "2026-12-17",
-      "title": "Register Today: 2027 Alternative Fuels and Feedstocks Office Peer Review Meeting",
-      "url": "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting",
+      "id": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+      "date": "2026-12-18",
+      "title": "DOE’s MARVEL Microreactor Achieves Criticality at Idaho National Laboratory",
+      "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
       "source": "foa",
       "category": "NOFO",
-      "sector": "ccs",
+      "sector": "nuclear",
       "amount_usd_m": null,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Virginia",
-      "stage": 1,
+      "location": "Idaho",
+      "stage": 6,
       "policy": null,
-      "detail_ai": "Register Today: 2027 Alternative Fuels and Feedstocks Office Peer Review Meeting The U.S. Department of Energy Alternative Fuels and Feedstocks Office will hold its 2027 Peer Review Meeting April 19–22, 2027, at the Hyatt Regency Crystal City in Arlington, Virginia.",
+      "detail_ai": "DOE’s MARVEL Microreactor Achieves Criticality at Idaho National Laboratory Department of Energy-funded MARVEL microreactor reaches key step on the path to becoming a first-of-its-kind nuclear test bed for industry. Office of Nuclear Energy December 18, 2026 Estimated Read Time min MARVEL microreact",
       "era": "edf"
     },
     {

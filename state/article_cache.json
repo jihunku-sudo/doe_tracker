@@ -814,5 +814,17 @@
     "sector": "ccs",
     "amount_usd_m": null,
     "date": "2026-12-17"
+  },
+  "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": "Idaho",
+    "stage": 6,
+    "policy": null,
+    "detail_ai": "DOE’s MARVEL Microreactor Achieves Criticality at Idaho National Laboratory Department of Energy-funded MARVEL microreactor reaches key step on the path to becoming a first-of-its-kind nuclear test bed for industry. Office of Nuclear Energy December 18, 2026 Estimated Read Time min MARVEL microreact",
+    "era": "edf",
+    "sector": "nuclear",
+    "amount_usd_m": null,
+    "date": "2026-12-18"
   }
 }
