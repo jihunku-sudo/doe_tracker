@@ -826,5 +826,17 @@
     "sector": "nuclear",
     "amount_usd_m": null,
     "date": "2026-12-18"
+  },
+  "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": "Colorado, Minnesota",
+    "stage": 1,
+    "policy": null,
+    "detail_ai": "Energy Department Keeps Minnesota Coal Plant Online to Prevent Blackouts Emergency order keeps critical generation available to power hardworking American families' homes and businesses in the Midwest. Energy.gov December 19, 2026 Estimated Read Time min WASHINGTON— U.S.",
+    "era": "edf",
+    "sector": "grid",
+    "amount_usd_m": null,
+    "date": "2026-12-19"
   }
 }

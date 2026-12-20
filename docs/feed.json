@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-19T01:49:57Z",
+  "generated_at": "2026-12-20T01:37:54Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
   "new_since_last": [
-    "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory"
+    "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts"
   ],
   "items": [
     {
-      "id": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
-      "date": "2026-12-18",
-      "title": "DOE’s MARVEL Microreactor Achieves Criticality at Idaho National Laboratory",
-      "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+      "id": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
+      "date": "2026-12-19",
+      "title": "Energy Department Keeps Minnesota Coal Plant Online to Prevent Blackouts",
+      "url": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
       "source": "foa",
       "category": "NOFO",
-      "sector": "nuclear",
+      "sector": "grid",
       "amount_usd_m": null,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Idaho",
-      "stage": 6,
+      "location": "Colorado, Minnesota",
+      "stage": 1,
       "policy": null,
-      "detail_ai": "DOE’s MARVEL Microreactor Achieves Criticality at Idaho National Laboratory Department of Energy-funded MARVEL microreactor reaches key step on the path to becoming a first-of-its-kind nuclear test bed for industry. Office of Nuclear Energy December 18, 2026 Estimated Read Time min MARVEL microreact",
+      "detail_ai": "Energy Department Keeps Minnesota Coal Plant Online to Prevent Blackouts Emergency order keeps critical generation available to power hardworking American families' homes and businesses in the Midwest. Energy.gov December 19, 2026 Estimated Read Time min WASHINGTON— U.S.",
       "era": "edf"
     },
     {
