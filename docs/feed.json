@@ -1,27 +1,29 @@
 {
-  "generated_at": "2026-12-21T01:46:16Z",
+  "generated_at": "2026-12-22T03:39:12Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
-  "new_since_last": [],
+  "new_since_last": [
+    "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries"
+  ],
   "items": [
     {
-      "id": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
-      "date": "2026-12-19",
-      "title": "Energy Department Keeps Minnesota Coal Plant Online to Prevent Blackouts",
-      "url": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
+      "id": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+      "date": "2026-12-21",
+      "title": "Energy Department to Use Defense Production Act Funding to Expand Capacity at Seven Refineries Across Five States",
+      "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
       "source": "foa",
       "category": "NOFO",
-      "sector": "grid",
-      "amount_usd_m": null,
+      "sector": "mixed",
+      "amount_usd_m": 150,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Colorado, Minnesota",
+      "location": "Arkansas, California, Louisiana 외 3개 주",
       "stage": 1,
-      "policy": null,
-      "detail_ai": "Energy Department Keeps Minnesota Coal Plant Online to Prevent Blackouts Emergency order keeps critical generation available to power hardworking American families' homes and businesses in the Midwest. Energy.gov December 19, 2026 Estimated Read Time min WASHINGTON— U.S.",
+      "policy": "DPA",
+      "detail_ai": "Energy Department to Use Defense Production Act Funding to Expand Capacity at Seven Refineries Across Five States Energy.gov December 21, 2026 Estimated Read Time min WASHINGTON— The U.S. Department of Energy (DOE) today announced more than $26 million in Defense Production Act (DPA) Title III fundi",
       "era": "edf"
     },
     {
