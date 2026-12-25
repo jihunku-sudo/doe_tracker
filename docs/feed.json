@@ -1,27 +1,29 @@
 {
-  "generated_at": "2026-12-24T02:59:20Z",
+  "generated_at": "2026-12-25T02:52:02Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
-  "new_since_last": [],
+  "new_since_last": [
+    "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
+  ],
   "items": [
     {
-      "id": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
-      "date": "2026-12-21",
-      "title": "Energy Department to Use Defense Production Act Funding to Expand Capacity at Seven Refineries Across Five States",
-      "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+      "id": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+      "date": "2026-12-23",
+      "title": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats",
+      "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
       "source": "foa",
       "category": "NOFO",
-      "sector": "mixed",
-      "amount_usd_m": 150,
+      "sector": "grid",
+      "amount_usd_m": null,
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Arkansas, California, Louisiana 외 3개 주",
+      "location": null,
       "stage": 1,
       "policy": "DPA",
-      "detail_ai": "Energy Department to Use Defense Production Act Funding to Expand Capacity at Seven Refineries Across Five States Energy.gov December 21, 2026 Estimated Read Time min WASHINGTON— The U.S. Department of Energy (DOE) today announced more than $26 million in Defense Production Act (DPA) Title III fundi",
+      "detail_ai": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats The U.S. Department of Energy (DOE) has proposed a rule to advance President Trump's Executive Order to secure the United States bulk-power system, protect grid reliability, and str",
       "era": "edf"
     },
     {

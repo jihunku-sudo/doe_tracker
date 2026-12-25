@@ -850,5 +850,17 @@
     "sector": "mixed",
     "amount_usd_m": 150,
     "date": "2026-12-21"
+  },
+  "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": null,
+    "stage": 1,
+    "policy": "DPA",
+    "detail_ai": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats The U.S. Department of Energy (DOE) has proposed a rule to advance President Trump's Executive Order to secure the United States bulk-power system, protect grid reliability, and str",
+    "era": "edf",
+    "sector": "grid",
+    "amount_usd_m": null,
+    "date": "2026-12-23"
   }
 }
