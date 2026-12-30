@@ -1,16 +1,18 @@
 {
-  "generated_at": "2026-12-29T04:31:43Z",
+  "generated_at": "2026-12-30T03:12:28Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
-  "new_since_last": [],
+  "new_since_last": [
+    "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam"
+  ],
   "items": [
     {
-      "id": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
-      "date": "2026-12-23",
-      "title": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats",
-      "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+      "id": "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
+      "date": "2026-12-29",
+      "title": "Energy Secretary Acts to Prevent Blackouts in Guam",
+      "url": "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
       "source": "foa",
       "category": "NOFO",
       "sector": "grid",
@@ -18,10 +20,10 @@
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": null,
-      "stage": 1,
-      "policy": "DPA",
-      "detail_ai": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats The U.S. Department of Energy (DOE) has proposed a rule to advance President Trump's Executive Order to secure the United States bulk-power system, protect grid reliability, and str",
+      "location": "Nationwide",
+      "stage": 2,
+      "policy": null,
+      "detail_ai": "Energy Secretary Acts to Prevent Blackouts in Guam Energy.gov December 29, 2026 Estimated Read Time min U.S. Secretary of Energy Chris Wright today issued an emergency order to prevent blackouts for hardworking families and businesses in Guam.",
       "era": "edf"
     },
     {
