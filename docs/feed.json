@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-30T03:12:28Z",
+  "generated_at": "2026-12-31T03:20:01Z",
   "sources": [
     "https://www.energy.gov/edf/listings/projects",
     "https://www.energy.gov/listings/recent-funding-opportunities-announcements"
   ],
   "new_since_last": [
-    "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam"
+    "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands"
   ],
   "items": [
     {
-      "id": "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
+      "id": "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
       "date": "2026-12-29",
-      "title": "Energy Secretary Acts to Prevent Blackouts in Guam",
-      "url": "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
+      "title": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands",
+      "url": "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
       "source": "foa",
       "category": "NOFO",
       "sector": "grid",
@@ -20,10 +20,10 @@
       "blurb": "",
       "enriched": true,
       "sponsor": "DOE Grant Program",
-      "location": "Nationwide",
+      "location": null,
       "stage": 2,
       "policy": null,
-      "detail_ai": "Energy Secretary Acts to Prevent Blackouts in Guam Energy.gov December 29, 2026 Estimated Read Time min U.S. Secretary of Energy Chris Wright today issued an emergency order to prevent blackouts for hardworking families and businesses in Guam.",
+      "detail_ai": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands Energy.gov December 29, 2026 Estimated Read Time min U.S.",
       "era": "edf"
     },
     {

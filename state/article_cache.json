@@ -874,5 +874,17 @@
     "sector": "grid",
     "amount_usd_m": null,
     "date": "2026-12-29"
+  },
+  "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands": {
+    "enriched": true,
+    "sponsor": "DOE Grant Program",
+    "location": null,
+    "stage": 2,
+    "policy": null,
+    "detail_ai": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands Energy.gov December 29, 2026 Estimated Read Time min U.S.",
+    "era": "edf",
+    "sector": "grid",
+    "amount_usd_m": null,
+    "date": "2026-12-29"
   }
 }
